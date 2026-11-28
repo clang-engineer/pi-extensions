@@ -1,5 +1,8 @@
 # pi-extensions
 
+[![pi-notify npm](https://img.shields.io/npm/v/@clang.engineer/pi-notify?label=pi-notify)](https://www.npmjs.com/package/@clang.engineer/pi-notify)
+[![pi-workloop npm](https://img.shields.io/npm/v/@clang.engineer/pi-workloop?label=pi-workloop)](https://www.npmjs.com/package/@clang.engineer/pi-workloop)
+
 Extensions for the [Pi coding agent](https://pi.dev/) that help you stay informed and keep multi-step work moving.
 
 | Extension | Purpose |
