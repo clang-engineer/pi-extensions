@@ -1,8 +1,29 @@
 # pi-extensions
 
-Personal Pi coding agent extensions.
+Extensions for the [Pi coding agent](https://pi.dev/) that help you stay informed and keep multi-step work moving.
 
-## Packages
+| Extension | Purpose |
+|---|---|
+| [pi-notify](packages/notify/README.md) | Completion and permission notifications, including desktop and tmux alerts. |
+| [pi-workloop](packages/workloop/README.md) | Bounded automatic continuation for multi-step tasks. |
 
-- `@clang.engineer/pi-notify` — completion and permission notifications for Pi.
-- `@clang.engineer/pi-workloop` — bounded automatic continuation for unattended multi-step work.
+## Install
+
+```sh
+pi install npm:@clang.engineer/pi-notify
+pi install npm:@clang.engineer/pi-workloop
+```
+
+## Usage
+
+Notifications work through Pi lifecycle events. Configure notification backends and filters in the [notify guide](packages/notify/README.md).
+
+Enable automatic continuation inside Pi:
+
+```text
+/workloop on
+/workloop status
+/workloop off
+```
+
+Workloop defaults to 10 continuations. Use it only within an approved task scope; cancellation does not undo changes. See the [workloop guide](packages/workloop/README.md) for limits and behavior.
